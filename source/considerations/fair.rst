@@ -20,7 +20,7 @@ Rich and consistent metadata is essential to make AI modules easily findable and
 
 * **Schema enforcement**: Every AI module registered in the platform catalog must provide a valid metadata description adhering to a defined JSON Schema.
 * **Comprehensive descriptors**: The schema combines user-defined fields (such as title, summary, description, DOI, dataset citations, model weights, software libraries, and input data modalities) with automatically populated fields from external sources (e.g., license details and modification timestamps from GitHub).
-* **Semantic linked data (MLDCAT-AP)**: The Platform API retrieves module metadata and serializes it into standard linked data formats (JSON-LD, RDF Turtle). It supports transformation into standard application profiles such as **MLDCAT-AP** (the Machine Learning DCAT Application Profile), enabling semantic search, catalog federation, and interoperability with external registries.
+* **Semantic linked data (MLDCAT-AP and FAIR4ML)**: The Platform API retrieves module metadata and serializes it into standard linked data formats (JSON-LD, RDF Turtle). It supports transformation into standard application profiles such as **MLDCAT-AP** (the Machine Learning DCAT Application Profile) and **FAIR4ML**, the JSON-LD profile defined by the `RDA FAIR4ML Task Force <https://www.rdahub.org/fair4ml/>`__ for describing machine learning models in a FAIR way. This enables semantic search, catalog federation, and interoperability with external registries, and allows the AI4EOSC catalog to be consumed by tools such as `FAIR4ML-Score <https://w3id.org/fair4ml/score>`__.
 
 .. note::
 

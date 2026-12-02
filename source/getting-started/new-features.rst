@@ -10,6 +10,7 @@ notified here.
 .. Template
 .. * 📘 new :doc:`... <...>` page (``2024-04-03``)
 
+* 📌 the AI4EOSC catalog becomes :ref:`compatible with FAIR4ML <considerations/fair:standardized metadata and semantic discovery>` (``2026-12-02``)
 * 📈 we release our the first version of our :doc:`new GenAI services </howtos-genai/index>` (``2026-11-16``)
 * 📈 we release a brand-new version of the :doc:`AI4EOSC Dashboard </dashboard/index>` (``2026-11-16``)
 * 📈 we started supporting :ref:`smart scheduling <considerations/footprint:Smart job scheduling>` to greener datacenters (``2026-03-12``)
