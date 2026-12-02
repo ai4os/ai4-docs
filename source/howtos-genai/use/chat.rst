@@ -25,6 +25,9 @@ Once you login, you will arrive to a landing page where you will be able to sele
 On the left panel, you can see the history of your conversations, with options to delete past conversations.
 We care about user privacy, so it's important to notice that your chat history (and attached documents) will be completely erased as soon as you delete it, and no data will be retained by the platform (see `our privacy policy <https://ai4eosc.eu/platform/privacy-policy/>`__).
 
+In the lower left corner, you can click your user icon to access your profile, where you will be able to see your usage with respect to :ref:`your current budget <howtos-genai/use/index:your daily budget>`.
+
+.. image:: /_static/images/genai-ui/profile.png
 
 Using the LLMs
 --------------

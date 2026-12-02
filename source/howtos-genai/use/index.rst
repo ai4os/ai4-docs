@@ -107,7 +107,6 @@ Each time you make a call to an LLM or agent, you will be consuming your **daily
 When you consume all your budget you will no longer be able to make further requests.
 After each day, your budget will be reset and you will be able to make calls again.
 
-
 Regarding user credits, each asset will consume a different amount of credits.
 As a general rule of thumb:
 
@@ -118,6 +117,10 @@ As a general rule of thumb:
 * MCP call typically do not consume credits.
 
 You can use `OpenAI tokenizer <https://platform.openai.com/tokenizer>`__ to get a rough estimate of how a given text maps into tokens.
+
+In your :ref:`dashboard profile <howtos-genai/use/chat:login>` you can see how much of your daily budget you have already consumed:
+
+.. image:: /_static/images/genai-ui/profile.png
 
 
 Your rate limits
