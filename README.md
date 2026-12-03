@@ -8,9 +8,24 @@ and similar documents produced to interact with the AI4EOSC platform.
 
 This documentation is deployed at:  http://docs.ai4eosc.eu/
 
+## Local development
+
+This project uses [uv](https://docs.astral.sh/uv/) for Python
+dependency management.
+
+### Prerequisites
+
+- Python 3.12+
+- uv
+
+### Install dependencies
+
+```bash
+uv sync --group docs
+
 If you want to build the documentation locally for development, run:
 ```bash
-make html
+uv run make html
 ```
 
 This will create a `build/html` folder with the built documentation.

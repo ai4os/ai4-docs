@@ -23,5 +23,8 @@ sphinx:
 
 # Optionally declare the Python requirements required to build your docs
 python:
-   install:
-   - requirements: ./requirements.txt
+  install:
+    - method: uv
+      command: sync
+      groups:
+        - docs
