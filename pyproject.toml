@@ -21,4 +21,5 @@ docs = [
 ]
 
 [tool.uv]
+default-groups = ["docs"]
 package = false

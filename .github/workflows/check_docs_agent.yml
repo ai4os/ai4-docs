@@ -23,12 +23,12 @@ jobs:
           python-version: '3.11'
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v9
+        uses: astral-sh/setup-uv@<full-40-char-sha>  # v7.x.y
         with:
           enable-cache: true
 
       - name: Install dependencies
-        run: uv sync --locked --group docs
+        run: uv sync --frozen --no-build
 
       - name: Run agent check script
         env:
