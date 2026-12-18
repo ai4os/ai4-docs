@@ -6,7 +6,7 @@ You can access the GenAI assets (LLMs/MCPs/Agents) via an OpenAI-compatible API 
 .. admonition:: Requirements
    :class: info
 
-   🔓 You need a :doc:`platform account </getting-started/register>` with :ref:`intermediate access level <reference/user-access-levels:Full access level>` or above.
+   🔓 You need a :doc:`platform account </getting-started/register>` with :ref:`Full access level <reference/user-access-levels:Full access level>`.
 
 To prevent name changes from breaking user workflows, we serve some persistent model names, namely ``AI4EOSC/default`` (for chat completions) and ``AI4EOSC/default-embeddings`` (to generate embeddings). Those aliases will point always to the latest models.
 
