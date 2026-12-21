@@ -6,11 +6,11 @@ How-Tos (GenAI)
 .. grid:: 1
     :gutter: 3
 
-    .. grid-item-card:: :fas:`brain;fa-lg sd-mr-2`  Train a Large Language Model
+    .. grid-item-card:: :fas:`brain;fa-lg sd-mr-2`  Fine-tune a Language Model
         :link: /howtos-genai/train-llm
         :link-type: doc
 
-        How to train an LLM in a distributed and private fashion using Federated Learning
+        How to fine-tune an LLM in a distributed and private fashion using Federated Learning
 
     .. grid-item-card:: :fas:`server;fa-lg sd-mr-2`  Deploy your GenAI asset
         :link: /howtos-genai/deploy/index
