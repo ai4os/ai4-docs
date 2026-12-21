@@ -121,7 +121,7 @@ The platform is developed and expanded through a collaborative ecosystem of **pr
    :caption: Howto guides (GenAI)
    :hidden:
 
-   Train your own LLM <howtos-genai/train-llm>
+   Fine-tune a Language Model <howtos-genai/train-llm>
    howtos-genai/deploy/index
    howtos-genai/use/index
 
